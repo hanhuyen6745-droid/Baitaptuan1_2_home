@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "es6", // Mã đầu ra tương thích với ES5 (trình duyệt cũ)
+    "module": "commonjs", // Hỗ trợ module Node.js
+    "lib": ["ES2016", "dom"], // Hỗ trợ ES2015 (bao gồm entries(), Math.trunc()) và DOM API
+    "strict": true, // Bật chế độ strict type checking
+    "esModuleInterop": true, // Tương thích tốt hơn với CommonJS và ES Modules
+    "skipLibCheck": true, // Bỏ qua kiểm tra thư viện để tăng tốc độ biên dịch
+    "forceConsistentCasingInFileNames": true, // Đảm bảo nhất quán tên file
+    "outDir": "./dist", // Thư mục đầu ra cho file .js
+    "rootDir": "./src" // Thư mục nguồn chứa file .ts
+  },
+  "include": ["src/**/*"], // Bao gồm tất cả file .ts trong thư mục src
+  "exclude": ["node_modules"] // Loại trừ node_modules
+}
